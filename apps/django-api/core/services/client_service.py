@@ -1,5 +1,5 @@
 from .base_service import BaseService
-from clients.repositories.client_repository import ClientRepository
+from core.repositories.client_repository import ClientRepository
 
 class ClientService(BaseService):
     def __init__(self):

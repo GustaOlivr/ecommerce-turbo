@@ -1,5 +1,5 @@
 """
-URL configuration for clients project.
+URL configuration for core project.
 
 The `urlpatterns` list routes URLs to views. For more information please see:
     https://docs.djangoproject.com/en/5.2/topics/http/urls/
@@ -16,8 +16,8 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from clients.controllers.health_controller import health
-from clients.controllers.client_controller import ClientController
+from core.controllers.health_controller import health
+from core.controllers.client_controller import ClientController
 from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView, SpectacularRedocView
 
 

@@ -1,4 +1,4 @@
-# clients/dtos/client_update_dto.py
+# core/dtos/client_update_dto.py
 from rest_framework import serializers
 
 class UpdateClientDTO(serializers.Serializer):

@@ -137,9 +137,9 @@ Learn more about the power of Turborepo:
 
 ## Comandos para API Django
 
-## Cria migração de entidade 
+## Cria migração do projeto 
 
-docker exec -it django-api python manage.py makemigrations clients
+docker exec -it django-api python manage.py makemigrations core
 
 ### Roda Migração 
 docker exec -it django-api python manage.py migrate

@@ -3,10 +3,10 @@ from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework import status
 
-from clients.services.client_service import ClientService
-from clients.dtos.create_client_dto import CreateClientDTO
-from clients.dtos.client_response_dto import ResponseClientDTO
-from clients.dtos.update_client_dto import UpdateClientDTO
+from core.services.client_service import ClientService
+from core.dtos.create_client_dto import CreateClientDTO
+from core.dtos.client_response_dto import ResponseClientDTO
+from core.dtos.update_client_dto import UpdateClientDTO
 from drf_spectacular.utils import extend_schema
 
 

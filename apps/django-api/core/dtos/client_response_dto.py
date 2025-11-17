@@ -1,4 +1,4 @@
-# clients/dtos/client_response_dto.py
+# core/dtos/client_response_dto.py
 from rest_framework import serializers
 
 class ResponseClientDTO(serializers.Serializer):
