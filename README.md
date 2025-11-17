@@ -133,3 +133,19 @@ Learn more about the power of Turborepo:
 - [Filtering](https://turborepo.com/docs/crafting-your-repository/running-tasks#using-filters)
 - [Configuration Options](https://turborepo.com/docs/reference/configuration)
 - [CLI Usage](https://turborepo.com/docs/reference/command-line-reference)
+
+
+## Comandos para API Django
+
+## Cria migração de entidade 
+
+docker exec -it django-api python manage.py makemigrations clients
+
+### Roda Migração 
+docker exec -it django-api python manage.py migrate
+
+### Analise de logs
+docker-compose logs -f django-api
+
+### Execução da api
+
